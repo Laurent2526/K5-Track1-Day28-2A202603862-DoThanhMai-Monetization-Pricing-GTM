@@ -100,9 +100,9 @@ flowchart LR
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ hoặc giám đốc trung tâm trả 6.000đ cho mỗi hội thoại hoàn thành; xử lý học phí, lịch khai giảng và đặt lịch học thử ngoài giờ.
-- Dòng 2 · Mỗi đơn vị có lãi không: Chi phí 1.821đ/job hoàn thành, giá 6.000đ và biên gộp 69,7%; containment 70% so với ngưỡng 53,1%.
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Qua EduManager với 1.200 trung tâm theo đề; sau chia 30%, biên còn 56,7%. Trust dựa trên handoff, giới hạn dữ liệu và xuất CSV theo điều khoản pilot.
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ hoặc giám đốc trung tâm trả 5.500đ cho mỗi hội thoại hoàn thành; xử lý học phí, lịch khai giảng và đặt lịch học thử ngoài giờ.
+- Dòng 2 · Mỗi đơn vị có lãi không: Chi phí 1.821đ/job hoàn thành, giá 5.500đ và biên gộp 66,9%; containment 70% so với ngưỡng 57,9%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Qua EduManager với 1.200 trung tâm theo đề; sau chia 30%, biên còn 52,7%. Trust dựa trên handoff, giới hạn dữ liệu và xuất CSV theo điều khoản pilot.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,7 +115,7 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: Bạn cùng lớp (chưa thực hiện test trực tiếp).
+- Người đọc: Chưa có — cần nhờ một bạn cùng lớp đọc trực tiếp.
 - Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa thực hiện.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |

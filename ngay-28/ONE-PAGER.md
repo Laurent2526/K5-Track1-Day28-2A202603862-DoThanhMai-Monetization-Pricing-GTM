@@ -9,15 +9,15 @@
 
 ## 2 · Trả theo cái gì
 
-- Value metric: Usage, một hội thoại hoàn thành · Vì sao: attribution thấp–trung bình, autonomy trung bình–cao; đăng ký khóa chưa quy được cho bot, containment giả định 70%
-- Chi phí mỗi job: 1.821đ · Sàn: 5.462đ · Trần: 6.000đ · Giá bán: 6.000đ · Biên lãi gộp: 69,7%
-- Ngưỡng sống còn: containment ≥ 53,1% · Eval hiện tại: 70%
+- Value metric: Usage, một hội thoại hoàn thành · Vì sao: attribution thấp–trung bình, autonomy trung bình–cao; đăng ký khóa chưa quy được cho bot, containment giả định 70%; giá thấp hơn trần 500đ để còn khoảng thương lượng
+- Chi phí mỗi job: 1.821đ · Sàn: 5.462đ · Trần: 6.000đ · Giá bán: 5.500đ · Biên lãi gộp: 66,9%
+- Ngưỡng sống còn: containment ≥ 57,9% · Eval hiện tại: 70%
 
 ## 3 · Gặp khách ở đâu
 
 - Pain moment: 21h30 tối thứ Bảy, phụ huynh hỏi học phí IELTS trên Zalo OA → Điểm nhúng: Zalo OA, inbox fanpage, plugin EduManager
-- Kênh 90 ngày: Partner-led qua EduManager · Ngân sách CAC: 105.319.296đ · Chi phí thật: 25.000.000đ · Gấp: 4,2 lần
-- Tháng 1: 3–5 trung tâm pilot, nhà sáng lập làm trực tiếp · Tháng 2–3: 20–30 trung tâm qua đối tác · Tháng 4+: mở rộng khi ≥80% trung tâm đạt containment ≥65%
+- Kênh 90 ngày: Partner-led qua EduManager · Ngân sách CAC: 92.719.296đ · Chi phí thật: 25.000.000đ · Gấp: 3,7 lần
+- Tháng 1: 3–5 trung tâm pilot, nhà sáng lập làm trực tiếp · Tháng 2–3: 20–30 trung tâm qua đối tác · Tháng 4+: mở rộng khi ≥80% trung tâm đạt containment ≥65% và biên sau chia vẫn ≥50%
 
 ## 4 · Vì sao họ tin
 

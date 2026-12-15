@@ -16,19 +16,19 @@
 
 | Con số | Giá trị | Ở đâu trong file |
 |---|---|---|
-| Doanh thu một khách mỗi tháng | 12.600.000đ | channel, B13 |
-| Doanh thu một khách mỗi tháng (USD) | 484,6 USD | channel, B14 |
-| Ngân sách CAC | 105.319.296đ | channel, B16 |
+| Doanh thu một khách mỗi tháng | 11.550.000đ | channel, B13 |
+| Doanh thu một khách mỗi tháng (USD) | 444,2 USD | channel, B14 |
+| Ngân sách CAC | 92.719.296đ | channel, B16 |
 | Chi phí thật để có một khách bằng người đi bán | 25.000.000đ | channel, B6 |
-| Ngân sách CAC ÷ chi phí thật (lần) | 4,2 lần | channel, B17 |
-| Biên lãi gộp nếu chia doanh thu cho đối tác | 56,7% | channel, B18 |
+| Ngân sách CAC ÷ chi phí thật (lần) | 3,7 lần | channel, B17 |
+| Biên lãi gộp nếu chia doanh thu cho đối tác | 52,7% | channel, B18 |
 
-- Kết luận vùng chết: Doanh thu 484,6 USD/tháng nằm trong vùng chết 50–1.000 USD, nên bán trực tiếp cần cân nhắc chi phí phục vụ và kênh phân phối. CAC lý thuyết 105,32 triệu bằng 4,2 lần chi phí bán trực tiếp 25 triệu nhưng hoàn vốn cần thời gian; qua EduManager có thể chạm 1.200 trung tâm và sau chia 30% vẫn còn biên 56,7%.
+- Kết luận vùng chết: Doanh thu 444,2 USD/tháng nằm trong vùng chết 50–1.000 USD, nên bán trực tiếp cần cân nhắc chi phí phục vụ và kênh phân phối. CAC lý thuyết 92,72 triệu bằng 3,7 lần chi phí bán trực tiếp 25 triệu nhưng hoàn vốn cần thời gian; qua EduManager có thể chạm 1.200 trung tâm. Sau chia 30%, biên còn 52,7%, chỉ hơn mốc 50% 2,7 điểm nên cần đo sát trong pilot.
 
 ## Kênh 90 ngày
 
 - Kênh: Partner-led
-- Lý do bằng số: CAC ngân sách 105,32 triệu bằng 4,2 lần chi phí bán 25 triệu; doanh thu 484,6 USD nằm trong vùng chết, nên thử kênh EduManager có sẵn 1.200 trung tâm, với biên sau chia đối tác 56,7%.
+- Lý do bằng số: CAC ngân sách 92,72 triệu bằng 3,7 lần chi phí bán 25 triệu; doanh thu 444,2 USD nằm trong vùng chết, nên thử kênh EduManager có sẵn 1.200 trung tâm. Biên sau chia đối tác 52,7% vẫn trên 50% nhưng cần theo dõi qua pilot.
 - Tên công ty đối tác: EduManager (tên giả theo đề bài A)
 - Đối tác được gì ngoài hoa hồng: Tính năng chăm sóc tuyển sinh ngoài giờ giúp tăng giá trị và khả năng giữ chân khách dùng phần mềm quản lý của họ.
 - Nếu họ bỏ mình ngày mai, họ mất gì: Mất tính năng tuyển sinh ngoài giờ và lợi thế giữ chân trung tâm; cần xác thực giá trị này trong pilot, chưa phải cam kết đã được đối tác xác nhận.

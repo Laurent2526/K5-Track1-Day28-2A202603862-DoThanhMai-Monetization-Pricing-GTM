@@ -7,9 +7,9 @@
 | Chi phí mỗi job (chia cho job hoàn thành) | 1.821đ | cost, B40 |
 | Giá sàn (3 ×) | 5.462đ/hội thoại hoàn thành | price, B23 |
 | Giá trần (cách bạn chọn) | 6.000đ/hội thoại hoàn thành | price, B30 |
-| Giá bán đề xuất | 6.000đ/hội thoại hoàn thành | price, B6 |
-| Biên lãi gộp | 69,7% | price, B21 |
-| Ngưỡng sống còn | 53,1% containment | price, B34 |
+| Giá bán đề xuất | 5.500đ/hội thoại hoàn thành | price, B6 |
+| Biên lãi gộp | 66,9% | price, B21 |
+| Ngưỡng sống còn | 57,9% containment | price, B34 |
 | Eval hiện tại | 70% containment | price, B33 |
 
 ## Số đi kèm
@@ -29,8 +29,8 @@
 
 ## Giá trần: chọn cách nào
 
-- Lý do chọn: Trần theo nhân công là 9–12,6 triệu đồng/tháng, tương đương 4.500–6.000đ trên mỗi hội thoại hoàn thành; trần theo giá trị là 32,4–81 triệu đồng/tháng, tương đương 16.200–40.500đ. Chọn mức cao theo nhân công 12,6 triệu vì chủ trung tâm tự kiểm được khoản lương 18 triệu, còn 324 triệu doanh thu quy đổi chưa chứng minh được là nhờ bot.
+- Lý do chọn: Trần theo nhân công là 9–12,6 triệu đồng/tháng, tương đương 4.500–6.000đ trên mỗi hội thoại hoàn thành; trần theo giá trị là 32,4–81 triệu đồng/tháng, tương đương 16.200–40.500đ. Chọn mức cao theo nhân công 12,6 triệu vì chủ trung tâm tự kiểm được khoản lương 18 triệu, còn 324 triệu doanh thu quy đổi chưa chứng minh được là nhờ bot. Giá bán 5.500đ thấp hơn trần 500đ để còn khoảng thương lượng và vẫn cao hơn sàn.
 
 ## Ngưỡng sống còn
 
-- Một câu: Containment cần ít nhất 53,1% để đạt biên lãi gộp mục tiêu 60%; eval hiện tại 70%, tức dư 16,9 điểm phần trăm.
+- Một câu: Containment cần ít nhất 57,9% để đạt biên lãi gộp mục tiêu 60%; eval hiện tại 70%, tức dư 12,1 điểm phần trăm.
