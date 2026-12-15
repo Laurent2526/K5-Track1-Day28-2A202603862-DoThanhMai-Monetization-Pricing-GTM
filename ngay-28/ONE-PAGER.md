@@ -1,28 +1,26 @@
-# MONETIZATION ONE-PAGER · <!-- Tên sản phẩm --> · <!-- ngày, dd/mm/yyyy -->
+# MONETIZATION ONE-PAGER · Trợ lý tư vấn buổi tối · 15/12/2026
 
-<!-- Một trang, in vừa một mặt giấy (khoảng 450 chữ). Mọi số khớp 3-cost-price.xlsx. Giữ nguyên 4 tiêu đề và các nhãn trước dấu ":" hoặc "?" để script đối chiếu. Cách làm: docs/08. -->
-
-**Một câu:** <!-- câu định vị đã chọn ở Trạm 1 -->
+**Một câu:** Trợ lý tư vấn tin nhắn ngoài giờ cho trung tâm tiếng Anh, nhận học phí, lịch khai giảng và đặt lịch học thử; ca cần phán đoán chuyển tư vấn viên.
 
 ## 1 · Ai trả tiền
 
-- Túi tiền: <!-- --> · Người duyệt chi: <!-- --> · Bị so với: <!-- -->
-- Phạm vi: nhận <!-- … --> / để người: <!-- … -->
+- Túi tiền: Nhân sự · Người duyệt chi: giám đốc hoặc chủ trung tâm · Bị so với: 2 tư vấn viên ca tối, 18 triệu đồng/tháng
+- Phạm vi: nhận câu hỏi học phí, lịch khai giảng và đặt lịch học thử / để người: phụ huynh muốn gặp người, xin giảm học phí, khiếu nại
 
 ## 2 · Trả theo cái gì
 
-- Value metric: <!-- --> · Vì sao: <!-- attribution …, autonomy …, thói quen thị trường … -->
-- Chi phí mỗi job: <!-- --> · Sàn: <!-- --> · Trần: <!-- --> · Giá bán: <!-- --> · Biên lãi gộp: <!-- … % -->
-- Ngưỡng sống còn: <!-- containment ≥ … % --> · Eval hiện tại: <!-- … % -->
+- Value metric: Usage, một hội thoại hoàn thành · Vì sao: attribution thấp–trung bình, autonomy trung bình–cao; đăng ký khóa chưa quy được cho bot, containment giả định 70%
+- Chi phí mỗi job: 1.821đ · Sàn: 5.462đ · Trần: 6.000đ · Giá bán: 6.000đ · Biên lãi gộp: 69,7%
+- Ngưỡng sống còn: containment ≥ 53,1% · Eval hiện tại: 70%
 
 ## 3 · Gặp khách ở đâu
 
-- Pain moment: <!-- [giờ] + [đang làm gì] + [ở đâu] --> → Điểm nhúng: <!-- -->
-- Kênh 90 ngày: <!-- --> · Ngân sách CAC: <!-- --> · Chi phí thật: <!-- --> · Gấp: <!-- … lần -->
-- Tháng 1: <!-- --> · Tháng 2–3: <!-- --> · Tháng 4+: <!-- -->
+- Pain moment: 21h30 tối thứ Bảy, phụ huynh hỏi học phí IELTS trên Zalo OA → Điểm nhúng: Zalo OA, inbox fanpage, plugin EduManager
+- Kênh 90 ngày: Partner-led qua EduManager · Ngân sách CAC: 105.319.296đ · Chi phí thật: 25.000.000đ · Gấp: 4,2 lần
+- Tháng 1: 3–5 trung tâm pilot, nhà sáng lập làm trực tiếp · Tháng 2–3: 20–30 trung tâm qua đối tác · Tháng 4+: mở rộng khi ≥80% trung tâm đạt containment ≥65%
 
 ## 4 · Vì sao họ tin
 
-- Bịa? <!-- --> · Dữ liệu? <!-- --> · Nếu ngừng hoạt động? <!-- -->
-- Bằng chứng đã có: <!-- --> · Còn thiếu (deadline): <!-- -->
-- Báo cáo tháng cho người giữ tiền: <!-- 3–4 con số -->
+- Bịa? Chỉ trả lời từ dữ liệu trung tâm duyệt; không chắc thì chuyển người, rà 5% hội thoại · Dữ liệu? Tin nhắn và số điện thoại không dùng huấn luyện theo điều khoản API cần xác nhận trước pilot; lưu tại Việt Nam, xóa sau 90 ngày là yêu cầu hợp đồng · Nếu ngừng hoạt động? Xuất CSV trong 5 ngày làm việc theo điều khoản pilot
+- Bằng chứng đã có: mô hình chi phí giả định và mẫu báo cáo tháng · Còn thiếu (deadline): eval, trách nhiệm, rollback, dashboard trước 31/12/2026
+- Báo cáo tháng cho người giữ tiền: 2.100 hội thoại ngoài giờ tự xử lý, 180 lịch học thử, 54 đăng ký ước tính/324 triệu học phí gộp chưa quy kết, 7,5 giờ QA

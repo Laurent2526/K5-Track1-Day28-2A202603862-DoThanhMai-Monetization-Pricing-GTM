@@ -94,15 +94,15 @@ flowchart LR
 
 - Họ và tên: Đỗ Thanh Mai
 - Mã học viên: 2A202603862
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Lớp: Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets.
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ hoặc giám đốc trung tâm trả 6.000đ cho mỗi hội thoại hoàn thành; xử lý học phí, lịch khai giảng và đặt lịch học thử ngoài giờ.
+- Dòng 2 · Mỗi đơn vị có lãi không: Chi phí 1.821đ/job hoàn thành, giá 6.000đ và biên gộp 69,7%; containment 70% so với ngưỡng 53,1%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Qua EduManager với 1.200 trung tâm theo đề; sau chia 30%, biên còn 56,7%. Trust dựa trên handoff, giới hạn dữ liệu và xuất CSV theo điều khoản pilot.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (chưa thực hiện test trực tiếp).
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa thực hiện.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Chưa có feedback thực tế; cần test trực tiếp | Bản hiện tại đã nêu đối tượng, metric, giá và kênh; sẽ chỉnh theo câu hỏi thật |
+
+
